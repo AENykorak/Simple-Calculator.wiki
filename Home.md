@@ -1,7 +1,6 @@
 Welcome to the SEG2105_Assignment5 wiki!
 
-**# Use Cases**
+# Use Cases
 
 
-
-**# Test Cases**
+# Test Cases
