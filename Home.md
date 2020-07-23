@@ -1,4 +1,4 @@
-#Welcome to the SEG2105_Assignment5 wiki!
+# Welcome to the SEG2105_Assignment5 wiki!
 
 # Use Cases
 * User enters any number from 0-9
