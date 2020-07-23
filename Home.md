@@ -1,6 +1,6 @@
-Welcome to the SEG2105_Assignment5 wiki!
+#Welcome to the SEG2105_Assignment5 wiki!
 
-#Use Cases
+# Use Cases
 * User enters any number from 0-9
 * User enters a number followed by a basic operator (+,-,*,/)
 * User presses the additive inverse button (+/-)
